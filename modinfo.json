@@ -37,7 +37,7 @@
   {
     "name": "GorillaShirts",
     "author": "developer9998",
-    "version": "2.4.9",
+    "version": "2.4.10",
     "git_path": "developer9998/GorillaShirts",
     "group": "Cosmetic",
     "dependencies": [
@@ -147,6 +147,33 @@
     "version": "1.1.0",
     "git_path": "Toastconcern/OldModes",
     "group": "Tweaks / Tools",
+    "dependencies": [
+      "Utilla"
+    ],
     "download_url": "https://github.com/Toastconcern/OldModes/releases/latest/download/OldModes.dll"
+  },
+  {
+    "name": "AlwaysOnCampfire",
+    "author": "ToastConcern",
+    "version": "1.0.0",
+    "git_path": "Toastconcern/AlwaysOnCampfire",
+    "group": "Tweaks / Tools",
+    "download_url": "https://github.com/Toastconcern/AlwaysOnCampfire/releases/latest/download/AlwaysonCampfire.dll"
+  },
+  {
+    "name": "MonkeFrames",
+    "author": "SirKingBinx",
+    "version": "2.1.0",
+    "git_path": "MonkeFrames/MonkeFrames",
+    "group": "Tweaks / Tools",
+    "download_url": "https://github.com/MonkeFrames/MonkeFrames/releases/latest/download/MonkeFrames.zip"
+  },
+  {
+    "name": "RoomCodeDisplay",
+    "author": "Olibobs",
+    "version": "1.1.0",
+    "git_path": "Olibobs81/RoomCodeDisplay",
+    "group": "Tweaks / Tools",
+    "download_url": "https://github.com/Olibobs81/RoomCodeDisplay/releases/latest/download/RoomCodeDisplay.dll"
   },
 ]
